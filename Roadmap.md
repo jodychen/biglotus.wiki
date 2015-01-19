@@ -9,3 +9,4 @@
 ## Optimizations
 * combine smaller js files
 * set up gzip for nodejs
+* look for recommendations at http://www.webpagetest.org
