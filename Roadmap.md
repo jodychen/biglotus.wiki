@@ -1,6 +1,10 @@
 ## Map
 * Lookup by zip
 * Lookup by address
+* Smaller map view port for ios and smaller mobile devices
 
 ## SEO 
 * Static Pages Integration
+
+## Optimizations
+* combine smaller js files
