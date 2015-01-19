@@ -8,3 +8,4 @@
 
 ## Optimizations
 * combine smaller js files
+* set up gzip for nodejs
