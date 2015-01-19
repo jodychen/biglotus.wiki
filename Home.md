@@ -1,7 +1,7 @@
 ## CMS
-Techy
-http://krasimir.github.io/techy/docs/
-http://krasimirtsonev.com/blog/article/No-back-end-blog-solution-with-Nodejs-and-Markdown
+Currently using Techy. Reference docs:
+* http://krasimir.github.io/techy/docs/
+* http://krasimirtsonev.com/blog/article/No-back-end-blog-solution-with-Nodejs-and-Markdown
 
 ### Interesting CMS possibilties
 * https://www.staticgen.com/
