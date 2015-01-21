@@ -11,7 +11,8 @@
 * Slices and dices on CSS support for all browsers and platforms
 * http://caniuse.com/#feat=flexbox
 
-### http://ami.responsivedesign.is/
+###  Am I Responsive 
+http://ami.responsivedesign.is/
 ![](https://dl.dropboxusercontent.com/u/5001971/Immersor/big-lotus-map.png)
 
 ### Responsive Design Cheat Sheet
