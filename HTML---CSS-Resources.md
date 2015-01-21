@@ -21,3 +21,5 @@ http://ami.responsivedesign.is/
 
 ### Responsive Design Cheat Sheet
 http://codeply.com/responsive-design-cheatsheet.html
+
+http://startbootstrap.com/bootstrap-resources/
