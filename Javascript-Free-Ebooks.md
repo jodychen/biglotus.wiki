@@ -7,5 +7,4 @@ These are in various formats and I checked them all.
 * http://learn.shayhowe.com/advanced-html-css/preprocessors/
 * https://leanpub.com/dowhatyoulove/read#leanpub-auto-should-you-submit-your-resum-through-a-recruiter
 
-
 * https://github.com/vhf/free-programming-books/blob/master/free-programming-books.md
