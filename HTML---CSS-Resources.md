@@ -1,3 +1,8 @@
+### Brunch, ultra-fast HTML5 build tool
+* NodeJS based, could even make static sites out of Markdown. Worth looking into and installing on Mac.
+* Separate from Gulp or Grunt
+* http://brunch.io/plugins.html
+
 ### CSS Filter Lab
 * Writes advanced CSS and animations for you; also an open-source project
 * http://html.adobe.com/webplatform/graphics/customfilters/cssfilterlab/index.dev.html
