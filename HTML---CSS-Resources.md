@@ -3,6 +3,10 @@
 * Separate from Gulp or Grunt
 * http://brunch.io/plugins.html
 
+### build bootstrap theme faster
+* exports less and css
+* http://pikock.github.io/bootstrap-magic/app/index.html#!/editor
+
 ### CSS Filter Lab
 * Writes advanced CSS and animations for you; also an open-source project
 * http://html.adobe.com/webplatform/graphics/customfilters/cssfilterlab/index.dev.html
