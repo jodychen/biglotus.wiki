@@ -15,3 +15,4 @@ http://www.webpagetest.org/performance_optimization.php?test=150121_VE_12JW&run=
 
 ### node package for pagespeed
 * https://www.npmjs.com/package/psi
+* https://developers.google.com/speed/pagespeed/insights/?url=biglotus.herokuapp.com&tab=desktop
