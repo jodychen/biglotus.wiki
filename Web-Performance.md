@@ -14,4 +14,4 @@ http://www.webpagetest.org/performance_optimization.php?test=150121_VE_12JW&run=
 * https://www.npmjs.com/package/filecache
 
 ### node package for pagespeed
-https://www.npmjs.com/package/psi
+* https://www.npmjs.com/package/psi
