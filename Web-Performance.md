@@ -12,3 +12,6 @@ http://www.webpagetest.org/performance_optimization.php?test=150121_VE_12JW&run=
 * http://www.sitepoint.com/serving-static-files-with-node-js/
 * http://webreflection.blogspot.com/2014/05/serving-static-files-twice-as-fast-in.html
 * https://www.npmjs.com/package/filecache
+
+### node package for pagespeed
+https://www.npmjs.com/package/psi
