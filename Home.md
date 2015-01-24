@@ -11,7 +11,3 @@ Currently using Techy. Reference docs:
 ### Universal File Converter
 * Pandoc
 * http://johnmacfarlane.net/pandoc/index.html
-
-## Integrated Development Environments
-* https://koding.com/
-* https://c9.io/
