@@ -1,7 +1,8 @@
 ### Koding
 * Affiliated with Koding University
 * Free like Heroku, virtual machine wakes up as needed.
-* https://koding.com/
+* 1 VM, 1 Core, 1GB RAM, 3GB Total Disk, 0 Always on VM
+* https://koding.com
 
 ### Cloud 9
 * Currently has accounts
@@ -11,8 +12,10 @@
 * https://c9.io/
 
 ## Brackets.io
+
 ### Code Connect
-*  Code connect allows you to synchronize your code in the currently activated brackets editor to others' activated editor. You can use code connect to share your code to others. It will be especially helpful when teaching students, having a team meeting or discuss with other programmers, etc. 
+* need
+* Code connect allows you to synchronize your code in the currently activated brackets editor to others' activated editor. You can use code connect to share your code to others. It will be especially helpful when teaching students, having a team meeting or discuss with other programmers, etc. 
 * https://github.com/tjwudi/brackets-code-connect
 
 ### Brackets Server
