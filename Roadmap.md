@@ -1,4 +1,5 @@
 ## Map
+* Auto-lookup by IP address
 * Lookup by zip
 * Lookup by address
 * Smaller map view port for ios and smaller mobile devices
