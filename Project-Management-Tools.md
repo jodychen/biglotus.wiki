@@ -21,6 +21,12 @@
 * for it to integrate with my workflow, such as Google Calendar, I need to user Zapier
 * https://producteev.com/
 
+### Bitrix24
+* free tier, up to 12 employees
+* lots of integration including Google Cal, Dropbox and Box
+* almost too many features, used for running a company
+* http://www.bitrix24.com/prices/
+
 ### Podio
 * interesting free tier, Up to 5 employees and 5 external users
 * Built in integration with Google Cal, Dropbox and Box
