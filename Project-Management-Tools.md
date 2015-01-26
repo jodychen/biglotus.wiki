@@ -35,3 +35,5 @@
 ### Project Management Zone
 * compares different project management systems, including issue management and project collaboration
 * http://project-management.zone/system/producteev,teamgantt
+
+http://en.wikipedia.org/wiki/Comparison_of_project_management_software
