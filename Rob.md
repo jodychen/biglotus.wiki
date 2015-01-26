@@ -2,8 +2,8 @@ This is the dharmacenters spreadsheet, where you can supply the blurb components
 * https://docs.google.com/spreadsheets/d/119_286Rlog9oFRwjEGDWzDN-sOs0APMKk0k_-wBMMGY/edit#gid=0 
 * https://github.com/jodychen/biglotus/blob/master/CMS/map/dharmacenters.csv
 
-…and this is one directory where the markdown goes:
-https://github.com/jodychen/biglotus/tree/master/CMS/ddefs
+…and this is one directory where the markdown goes:  
+https://github.com/jodychen/biglotus/tree/master/CMS/ddefs  
 create files there, name them without spaces, the site will convert them to .html
 
 Metadata considerations
