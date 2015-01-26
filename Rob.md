@@ -6,6 +6,5 @@ This is the dharmacenters spreadsheet, where you can supply the blurb components
 https://github.com/jodychen/biglotus/tree/master/CMS/ddefs  
 create files there, name them without spaces, the site will convert them to .html
 
-Metadata considerations
-Sometimes you'd want to include a list, and this is especially true for tagging. You can use this format:
+For metadata, sometimes you'd want to include a list for a fieldj. This is especially true for tagging. You can use this format:  
 tags: [definition, book, tag3]
