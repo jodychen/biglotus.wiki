@@ -32,6 +32,12 @@
 * Built in integration with Google Cal, Dropbox and Box
 * https://podio.com/site/features/features-index
 
+### ClockingIT
+* free hosted application for tracking all your tasks, issues, projects and time spent, with a focus on software development and handling large amounts of tasks. 
+* gnatt charts, tasks, timesheets
+* Ruby application developed and maintained by a couple in Norway
+* http://www.clockingit.com/about
+
 ### Project Management Zone
 * compares different project management systems, including issue management and project collaboration
 * http://project-management.zone/system/producteev,teamgantt
