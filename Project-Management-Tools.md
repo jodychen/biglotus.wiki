@@ -1,7 +1,8 @@
 ## Cloud Hosted
 ### Freedcamp
 * very intriguing -- similar to BaseCamp, which Jody really likes
-* free model with paid extensions, such as Google Drive, unlimited users and projects
+* free model with paid extensions, such as Google Drive, 
+* unlimited users and projects with Google Calendar Integration
 * no mobile apps, no gnatt charts
 * user permissions, admin, contributor, and client
 * https://freedcamp.com/
