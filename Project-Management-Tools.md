@@ -1,3 +1,11 @@
+## Cloud Hosted
+### Freedcamp
+* very intriguing -- similar to BaseCamp, which Jody really likes
+* free model with paid extensions, such as Google Drive, unlimited users and projects
+* no mobile apps, no gnatt charts
+* user permissions, admin, contributor, and client
+* https://freedcamp.com/
+
 ### Trello
 * Kanban for collaborative projects with to-do lists
 * unlimited teammates, workspaces, and projects free
@@ -38,6 +46,37 @@
 * Ruby application developed and maintained by a couple in Norway
 * http://www.clockingit.com/about
 
+## Open-source for self-hosted
+### Redmine
+* most well known, ruby based
+* tons of features, no direct google calendar integration (iframe)
+* active plugins
+* gantt, calendar, issues, news, files, forums, and wikis
+* http://www.redmine.org/guide
+* free hosted service:  
+https://www.hostedredmine.com/
+
+### Open Project
+* another huge project, written in Ruby and AngularJs
+* enterprise level
+* no google calendar integration
+* https://www.openproject.org/features/
+
+### Chili Project
+* Ruby Based
+* enterprise level
+* no google calendar integration
+* https://www.chiliproject.org/projects/chiliproject
+
+### SprintApp
+* Agile Methodology
+* Can easily deploy from github to heroku
+* http://www.sprintapp.com/
+
+## Information and Comparison Tools
+### Capterra
+* Way to Find Business Software
+* http://www.capterra.com/project-management-software/spotlight/132230/Freedcamp/Freedcamp
 ### Project Management Zone
 * compares different project management systems, including issue management and project collaboration
 * http://project-management.zone/system/producteev,teamgantt
