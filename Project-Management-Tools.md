@@ -5,6 +5,7 @@
 * unlimited users and projects with Google Calendar Integration
 * no mobile apps, no gnatt charts
 * user permissions, admin, contributor, and client
+* has google account
 * https://freedcamp.com/
 
 ### Trello
@@ -13,6 +14,7 @@
 * not sure how assigning things to people work
 * integration with dropbox, google drive, and google calendar
 * automatically creates gnatt charts with third party tool
+* has google account
 * https://trello.com/
 
 ### Asana
@@ -20,6 +22,7 @@
 * harvest, a time tracking and online invoicing application for freelancers & small businesses.
 * automatically creates gnatt charts with third party tool, http://www.instagantt.com/
 * best 3rd party integration, but no private workspaces
+* has google account
 * https://asana.com/apps/harvest
 * https://www.getharvest.com/
 
@@ -28,6 +31,7 @@
 * currently evaluating
 * integration with dropbox and box
 * for it to integrate with my workflow, such as Google Calendar, I need to user Zapier
+* has google account
 * https://producteev.com/
 
 ### Bitrix24
