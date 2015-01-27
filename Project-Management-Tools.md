@@ -8,6 +8,11 @@
 * has google account
 * https://freedcamp.com/
 
+### WorkMate
+* at first blush, very similar in model to Freedcamp
+* not many reviews on it
+* http://workmateapp.com/en
+
 ### Trello
 * Kanban for collaborative projects with to-do lists
 * unlimited teammates, workspaces, and projects free
@@ -60,6 +65,14 @@
 * http://www.redmine.org/guide
 * free hosted service:  
 https://www.hostedredmine.com/
+
+### Taiga
+* project management platform for startups and agile developers & designers who want a simple, beautiful tool that makes work truly enjoyable
+* many comparisons to redmine, but has phyton backend, deployable to heroku?
+* initially gorgeous interface with kanban and issue tracking
+* relatively new, still in beta
+* focuses on software development, specifically, the agile process
+* https://taiga.io/
 
 ### Open Project
 * another huge project, written in Ruby and AngularJs
