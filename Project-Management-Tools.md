@@ -77,6 +77,7 @@ https://www.hostedredmine.com/
 ### Capterra
 * Way to Find Business Software
 * http://www.capterra.com/project-management-software/spotlight/132230/Freedcamp/Freedcamp
+
 ### Project Management Zone
 * compares different project management systems, including issue management and project collaboration
 * http://project-management.zone/system/producteev,teamgantt
