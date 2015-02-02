@@ -11,3 +11,9 @@ Currently using Techy. Reference docs:
 ### Universal File Converter
 * Pandoc
 * http://johnmacfarlane.net/pandoc/index.html
+
+## Front-facing Editors
+* reviews of multiple options: http://waitingfortheelevator.com/a-review-of-node-js-content-management-systems
+* https://github.com/primaryobjects/contentblocks
+* demo: http://contentblocks.herokuapp.com/
+* CKEditor, more explanation at [stackoverflow](http://stackoverflow.com/questions/21378630/node-js-sails-js-wysiwyg-editor-images)
