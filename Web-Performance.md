@@ -16,3 +16,8 @@ http://www.webpagetest.org/performance_optimization.php?test=150121_VE_12JW&run=
 ### node package for pagespeed
 * https://www.npmjs.com/package/psi
 * https://developers.google.com/speed/pagespeed/insights/?url=biglotus.herokuapp.com&tab=desktop
+
+### Load Impact
+* free tier:  250 Virtual users; 5 mins; 5x 
+* generate load from across the globe
+* run realistic load tests
